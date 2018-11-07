@@ -1,6 +1,6 @@
-- Download and install Java 64-bit.
-- Download and install JDK 8 64-bit.
-- Install **Eclipse IDE for Java Developers**.
+- Download and install **Java 64-bit**.
+- Download and install **JDK 8 64-bit**.
+- Install **Eclipse IDE for Java Developers 64-bit**.
 - Set up Git command line.
 - In Git command line clone the project by: 
 `git clone https://github.com/TechnionYP5779/team4.git`
