@@ -2,7 +2,7 @@
 - Set up Git command line.
 - In Git command line clone the project by: 
 `git clone https://github.com/TechnionYP5779/team4.git`
-- git clone should create a directory named **team4**.
-- Inside Eclipse, New -> Import -> Maven -> Existing Maven Projects -> team4.
+this should create a directory named **team4**.
+- Inside Eclipse, click New -> Import -> Maven -> Existing Maven Projects -> team4.
 this should open team4 project.
-- Run the tests by: Run As -> JUnit tests. 
+- Run the tests: Right click on the project name -> Run As -> JUnit tests. 
