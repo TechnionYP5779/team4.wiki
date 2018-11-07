@@ -1,3 +1,5 @@
+- Download and install Java 64-bit.
+- Download and install JDK 8 64-bit.
 - Install **Eclipse IDE for Java Developers**.
 - Set up Git command line.
 - In Git command line clone the project by: 
