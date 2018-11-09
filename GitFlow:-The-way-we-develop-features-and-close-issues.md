@@ -35,7 +35,7 @@ Follow the guide lines bellow to fix an issue:
 6. **Close the issue** - once your pull request will be approved by all it's reviewers, your changes will be made to the master branch and you will need to manually close the issue.
 
 ## Notes
-- If the GIT terminology is confusing you, please address the Git Fundamentals wiki page (will be uploaded shortly).
+- If the GIT terminology is confusing you, please address the [Git Fundamentals](https://github.com/TechnionYP5779/team4/wiki/Git-Fundamentals) wiki page.
 - I know this methodology adds a bit of overhead to your work (branch for every issue, pull request each time), but once getting used to working in this manner, merges happen much faster (with many less conflicts, and thus time spent on resolving them), and the history is well documented, allowing each team member to keep track not only of his own work, but the work of everyone else.
 - Pull requests help us, the don't slow us down. By working with them, we allow the catching of mistakes way before the become a real hassle. They help us integrate different code by making sure all relevant team members are on the same page.
 - Don't be shy with your commits. Generally speaking, the more the merrier. Make sure every commit is documented with a well phrased message with meaning, though.
