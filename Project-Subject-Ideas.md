@@ -29,7 +29,7 @@ The app can find apartments based on many factors such as:
 - Are there Entertainment places which can be reached by foot.
 - Is the kindergarten on the way to workplace.
 
-And many other factors. The user can be given questions when first introduced to the app, about his age, married/not married, kids and their ages, religious/not religious, his workplace and so on, and computing best apartments based on default factors, or, the user can be given advanced search options to fill his exact requirements.
+And many other factors. The user can be given questions when first introduced to the app, about his age, married/not married, kids and their ages, religious/not religious, his workplace and so on, then the app computes best apartments based on default factors, or, the user can be given advanced search options to fill his exact requirements.
 
 Another feature we can implement is showing heat maps that describe the environment based on some factors(i.e. traffic load). This can help the user get a deep understanding of the surrounding area.
 
