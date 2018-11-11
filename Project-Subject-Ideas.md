@@ -20,7 +20,7 @@ The idea is to give users listings that describe the environment and the neighbo
 ### Novelty
 As you probably know, there are many apps out there for finding an apartment. All of those apps have a limitation in that they rely on Queried Data, they pick apartments dependent on factors such as: Number of partners, Floor of apartment, Are pets allowed?, Is there a backyard. And so on... 
 
-What they lack, is Optimisation Computations based on factors of the outside environment, which takes into consideration the location of the apartment related to other layers of objects and buildings surrounding it, Schools, Bus stations, Entertainment places, Restaurants, Hospitals, Synagogue (Or other places of worship).
+What they lack, is Spatial Analysis and Optimisation Computations based on factors of the outside environment, which takes into consideration the location of the apartment related to other layers of objects and buildings surrounding it, Schools, Bus stations, Entertainment places, Restaurants, Hospitals, Synagogue (Or other places of worship).
 The app can find apartments based on many factors such as:
 - Distance from workplace.
 - Distance from kindergartens (if user has kids).
