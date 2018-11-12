@@ -13,7 +13,7 @@ What technological means will be needed in order to develop this idea? Make sure
 
 ***
 
-## Idea #1: Apartment Finder (by Ameer Amer)
+## Idea #1: Apartment Finder (by A'meer A'mer)
 When trying to find a new apartment, what's outside the apartment is as important as to what's inside it.
 The idea is to give users listings that describe the environment and the neighbourhood of apartments, and find the **best** apartments which suffice the users's requirements, (i.e. distance from workplace).
 
