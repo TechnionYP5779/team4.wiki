@@ -1,6 +1,6 @@
 | | |
 | --- | --- |
-| Location   | Taub 236 |
+| Location   | Taub 235 |
 | Date | November 7th |
 | Hour | 12:30 |
 | Attendance | All team |
