@@ -4,8 +4,6 @@ Here are the team member's vacations* by the weeks of the semester:
 ### Week 2
 ### Week 3
 ### Week 4
-Ameer Amer
-
 ### Week 5
 Max Calderon
 
@@ -25,6 +23,7 @@ Ron Marcovich
 Yuval Ron
 
 ### Week 10
+Ameer Amer
 
 ### Week 11
 
