@@ -1,14 +1,8 @@
 Here are the team member's vacations* by the weeks of the semester:
 
 ### Week 1
-Guy Menhel
-
 ### Week 2
-Ron Marcovich
-
 ### Week 3
-Yuval Ron
-
 ### Week 4
 Ameer Amer
 
@@ -22,10 +16,13 @@ Rany Jamal
 Moshe Sabag
 
 ### Week 7
+Guy Menhel
 
 ### Week 8
+Ron Marcovich 
 
 ### Week 9
+Yuval Ron
 
 ### Week 10
 
