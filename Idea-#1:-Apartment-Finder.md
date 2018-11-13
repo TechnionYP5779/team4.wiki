@@ -8,6 +8,7 @@ As you probably know, there are many apps out there for finding an apartment. Al
 What they lack, is Spatial Analysis and Optimisation Computations based on factors of the outside environment, which takes into consideration the location of the apartment related to other layers of objects and buildings surrounding it, Schools, Bus stations, Entertainment places, Restaurants, Hospitals, Synagogue (Or other places of worship).
 The app can find apartments based on many factors such as:
 - Distance from workplace.
+- Is there a close Synagogue (if user is religious).
 - Distance from kindergartens (if user has kids).
 - Distance from train station.
 - Is there a bus station next to the apartment which leads to workplace.
