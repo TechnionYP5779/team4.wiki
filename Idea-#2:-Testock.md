@@ -20,7 +20,7 @@ Testock is more than just a smart drive, it is more like a social network. Each 
 The main feature of our project - each user can upload his scan for a specific exam. The user specifies important details about the scan: total grade points received for each question and more. A PDF editor will be provided to the user enabling him to omit non-relevant pages from him scan and to add a colorful and informative cover.
 
 ### Rate Scan and Discussion
-Every user can rate other scan by their readability and other aspects. For each question, there will be a discussion on the scanned solution. 
+Every user can rate other scans by their readability and other aspects. For each question, there will be a discussion on the scanned solution. 
 
 ### Find Scans
 Filtering the scans by faculty, course, semester, lecturer name, readability, grade.
