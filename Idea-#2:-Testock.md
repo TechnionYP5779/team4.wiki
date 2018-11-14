@@ -5,7 +5,7 @@ When learning to a test many students prefer to solve exams from previous semest
 There are many disadvantages in the current state:
 * The scans are uploaded by the students to different platforms such as Facebook groups, Faculty Google Drive and Dropbox. This cause a big mess and time-consuming.
 * Many scans are hard to read.
-* Many scans are not perfect (grade 100) and includes some mistakes.
+* Many scans are not perfect (grade less than 100) and includes some mistakes.
 * Every semester, similar discussions are repeated in the Facebook groups on specific questions.
 * When solving the exams, the student needs to write himself a list of solved and unsolved exams.
 * When a student wants to upload his test scan, he often wants to omit his ID number and empty pages.
