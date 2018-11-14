@@ -7,5 +7,5 @@
 | | |
 
 ## Topics
-* Discussing different ideas for the project.
+* Discussing different ideas for the project, especially the Testocks and Traveling application.
 * Continuous working on the Sparteniezer project.
