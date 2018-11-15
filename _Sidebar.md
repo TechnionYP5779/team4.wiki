@@ -4,6 +4,7 @@
   * [Git Fundamentals](https://github.com/TechnionYP5779/team4/wiki/Git-Fundamentals)
   * [Git Flow](https://github.com/TechnionYP5779/team4/wiki/GitFlow)
   * [Push Procedure](https://github.com/TechnionYP5779/team4/wiki/Push-Procedure)
+  * [Integrate GitHub Issues](https://github.com/TechnionYP5779/team4/wiki/Integrating-GitHub-Issues-With-Eclipse)
 * Team Meetings
   * [Team Scheduele](https://github.com/TechnionYP5779/team4/wiki/Team-Scheduele)
   * [Meeting #3](https://github.com/TechnionYP5779/team4/wiki/Team-Meeting-%233)
