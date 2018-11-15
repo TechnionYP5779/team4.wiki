@@ -1,19 +1,18 @@
-* In Eclipse toolbar click Help->Install New Software...
-* In Work with field, paste this URL: http://download.eclipse.org/egit/updates
-* Click Select All and Next.
-* Agree to the terms, and click Finish.
-* Restart Eclipse.
-* Again, In Eclipse toolbar click Help->Install New Software...
-* Click Add...
-* In the Name field type GitHub Mylyn Connector.
-* In the location field, paste this URL: http://download.eclipse.org/egit/github/updates
-* Click Select All, Next, agree to the terms, Next.
-* Restart Eclipse.
-* Right click on the project, then click properties.
-* Choose Task Repository->Add Task Repository->GitHub Issues.
-* In Server field, paste this URL: https://github.com/TechnionYP5779/team4
-* In User ID and Password, write your GitHub credentials, and click Finish.
-* In Eclipse toolbar, Click Window->Show View->Task List.
-* Click New->New Query.
-* Choose team4 task repository, give it a title of say team4 and choose your filters.
-* Click Finish, you should see the issues at Task List.
+1. In Eclipse toolbar click Help->Install New Software...
+2. In Work with field, paste this URL: http://download.eclipse.org/egit/updates
+3. Click Select All and Next, Agree to the terms, and click Finish.
+4. Restart Eclipse.
+5. Again, In Eclipse toolbar click Help->Install New Software...
+6. Click Add...
+7. In the Name field type GitHub Mylyn Connector.
+8. In the location field, paste this URL: http://download.eclipse.org/egit/github/updates
+9. Click Select All, Next, agree to the terms, Next.
+10. Restart Eclipse.
+11. Right click on the project, then click properties.
+12. Choose Task Repository->Add Task Repository->GitHub Issues.
+13. In Server field, paste this URL: https://github.com/TechnionYP5779/team4
+14. In User ID and Password, write your GitHub credentials, and click Finish.
+15. In Eclipse toolbar, Click Window->Show View->Task List.
+16. Click New->New Query.
+17. Choose team4 task repository, give it a title of say team4 and choose your filters.
+18. Click Finish, you should see the issues at Task List.
