@@ -12,6 +12,11 @@ There are many disadvantages in the current state:
 
 Testock is a new platform for exams scans which tries to replace the other existing platforms.
 
+## Frameworks
+* [AngularJS](https://angularjs.org) - client side web app
+* [Firebase](https://firebase.google.com/) - backend: database, cloud computations and storage
+* [HummusJS](https://github.com/galkahana/HummusJS) - for PDF manipulation
+
 ## Features
 ### Social Network
 Testock is more than just a smart drive, it is more like a social network. Each user can register to the website and create is own account. Then he can send messages to other users and more.
