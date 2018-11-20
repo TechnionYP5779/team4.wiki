@@ -71,7 +71,7 @@ Parse Server is an open source version of the Parse backend that can be deployed
 
 However, Parse stopped developing in January 2017 and as time goes by losing its compatibility with modern platforms and environments. For this reason, it is difficult to find support and documentations for Parse online.
 ## PDF Manipulation Frameworks
-### [HummusJS](https://github.com/galkahana/HummusJS)
+### 1. [HummusJS](https://github.com/galkahana/HummusJS)
 Hummus is a NodeJS module for Creating, Parsing and Modifying PDF files and streams.
 The module has the following set of features:
 1. Create new PDF files, Modify existing ones.
@@ -90,6 +90,6 @@ The module has the following set of features:
 1. You can also read JPGs, TIFFS, PDFs from custom streams implementations. natively the library supports files, but you don't have to stick just to that (unfortunately, fonts, at this point must still be files).
 1. In addition to the high level features the module provides powerful access to the low level building blocks of the PDF in both reading and writing, so essentially you can do anything PDF.
 
-### [PDFKit](http://pdfkit.org/)
+### 2. [PDFKit](http://pdfkit.org/)
 PDFKit is a PDF document generation library for Node and the browser that makes creating complex, multi-page, printable documents easy. It's written in CoffeeScript, but you can choose to use the API in plain 'ol JavaScript if you like. The API embraces chainability, and includes both low level functions as well as abstractions for higher level functionality. The PDFKit API is designed to be simple, so generating complex documents is often as simple as a few function calls.
 However, PDFKit doesn't allow advanced manipulations, such as removing pages from PDFs.
