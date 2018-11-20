@@ -12,11 +12,6 @@ There are many disadvantages in the current state:
 
 Testock is a new platform for exams scans which tries to replace the other existing platforms.
 
-## Frameworks
-* [AngularJS](https://angularjs.org) - client side web app
-* [Firebase](https://firebase.google.com/) - backend: database, cloud computations and storage
-* [HummusJS](https://github.com/galkahana/HummusJS) - for PDF manipulation
-
 ## Features
 ### Social Network
 Testock is more than just a smart drive, it is more like a social network. Each user can register to the website and create is own account. Then he can send messages to other users and more.
@@ -44,3 +39,16 @@ Testock will work not only for the computer faculty in the Technion. It will for
 
 ### Points
 For each action in the website, the user will receive points. Like a small competition - "who uploads the best scans?". A collaboration with ASAT is possible, allowing users to convert points to books or meals in Beit HaStudent.
+
+## Frameworks
+### [AngularJS](https://angularjs.org) - client side web app
+### [Firebase](https://firebase.google.com/) - backend: database, cloud computations and storage
+![](https://firebase.google.com/images/brand-guidelines/logo-standard.png)
+Firebase is a mobile and web application development platform founded in 2011 and then acquired by Google in 2014. Firebase provides a variety of cloud services for mobile and web applications, and offers an SDK compatible with many environments such as Android, iOS, JavaScript and C++. This platform makes it very easy to develop advanced and complex functionalities.
+
+#### Firebase Authentication
+In Testock we want to have a user-based experience in order to allow users to rate, comment and ask questions about scans. We also want to have some details about the user who uploaded a scan, so we will need to maintain a database of users and we can do it with Firebase Authentication.
+#### Firebase Firestore
+#### Firebase Storage
+#### Firebase 
+### [HummusJS](https://github.com/galkahana/HummusJS) - for PDF manipulation
