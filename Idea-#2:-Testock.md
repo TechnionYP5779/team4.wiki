@@ -101,14 +101,15 @@ Although initially seem perfect for the job, further examination of those tool r
 Also, there has been some serious security issues with all of those CMSs, which makes it less than ideal for us to use.
 
 #### 3. Native Website Development
-![PHP MySQL](https://viewen.com/wp-content/uploads/2018/02/php.gif)
+![PHP MySQL](https://www.romegeorgiawebsites.com/images/phpmysql.png)
 
 This will be a quick one. Although possible, developing a website without any framework, or using a minimal frame work such as bootstrap alone (just the client side) will be really inefficient. The amount of code we will have to write in order to implement trivial behavior is massive and for sure our code will not be as good as the one written by many professional and experienced developers over years. \
 Even using PHP frameworks like Laravel and others is really outdated as it does not allow us to harness powerful up-to-date features such as variable injection and many many more (which Angular provides by default).
 
 ### Back-end
 #### 1. [Firebase](https://firebase.google.com/) - best option
-![](https://firebase.google.com/images/brand-guidelines/logo-standard.png)
+![](https://firebaseopensource.com/logo-small.png)
+
 Firebase is a mobile and web application development platform founded in 2011 and then acquired by Google in 2014. Firebase provides a variety of cloud services for mobile and web applications, and offers an SDK compatible with many environments such as Android, iOS, JavaScript and C++. This platform makes it very easy to develop advanced and complex functionalities. **Firebase is available for free under some capacity limitations (We are not expected to exceed the limits for this project)**
 
 ##### Firebase Authentication
@@ -121,6 +122,8 @@ In Testock we will need to store the scans themselves in the cloud, and for this
 In Testock we want to save resources on the client side, so we will want to make some computations and data processing in the cloud. Firebase Cloud Functions allows us to define NodeJS functions to run on the cloud with various triggers.
 
 #### 2. [Parse](https://parseplatform.org/)
+![Parse logo](https://d2.alternativeto.net/dist/icons/parse_79449.png?width=128&height=128&mode=crop&upscale=false)
+
 Parse Server is an open source version of the Parse backend that can be deployed to any infrastructure that can run Node.js. The source is available on a GitHub repo. 
 
 * Parse Server is not dependent on the hosted Parse backend.
@@ -131,6 +134,8 @@ Parse Server is an open source version of the Parse backend that can be deployed
 However, Parse stopped developing in January 2017 and as time goes by losing its compatibility with modern platforms and environments. For this reason, it is difficult to find support and documentations for Parse online.
 ## PDF Manipulation Frameworks
 ### 1. [HummusJS](https://github.com/galkahana/HummusJS)
+![Hummus PDF Logo](http://static.tumblr.com/3b2e47a05082ea14431955a3c3f8bbd1/r6leo78/Uaymjrd3w/tumblr_static_hummus144.png)
+
 Hummus is a NodeJS module for Creating, Parsing and Modifying PDF files and streams.
 The module has the following set of features:
 1. Create new PDF files, Modify existing ones.
