@@ -100,6 +100,12 @@ The most popular CMS systems are WordPress, Joomla! and Drupal. Each CMS is used
 Although initially seem perfect for the job, further examination of those tool reveal the problem - they are too easy to work with. By itself, it is of course a good thing, but the consequences are bad. There is a lot of code that runs without our control. That makes it very hard for us to implement only the functionality we desire and makes us depend the cms itself. This is not the case with Angular, for example.\
 Also, there has been some serious security issues with all of those CMSs, which makes it less than ideal for us to use.
 
+#### 3. Native Website Development
+![PHP MySQL](https://viewen.com/wp-content/uploads/2018/02/php.gif)
+
+This will be a quick one. Although possible, developing a website without any framework, or using a minimal frame work such as bootstrap alone (just the client side) will be really inefficient. The amount of code we will have to write in order to implement trivial behavior is massive and for sure our code will not be as good as the one written by many professional and experienced developers over years. \
+Even using PHP frameworks like Laravel and others is really outdated as it does not allow us to harness powerful up-to-date features such as variable injection and many many more (which Angular provides by default).
+
 ### Back-end
 #### 1. [Firebase](https://firebase.google.com/) - best option
 ![](https://firebase.google.com/images/brand-guidelines/logo-standard.png)
