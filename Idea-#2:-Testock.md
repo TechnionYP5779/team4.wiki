@@ -81,6 +81,25 @@ Let's run a quick calculation: A single exam with, let's say 30 students, each p
 
 Angular is a TypeScript-based open-source front-end web application platform. It is a platform that makes it easy to build applications with the web. Angular combines declarative templates, dependency injection, end to end tooling, and integrated best practices to solve development challenges. Angular empowers developers to build applications that live on the web, mobile, or the desktop
 
+#### 2. Content Managment Systems (CMS) - Joomla, Drupal, Wordpress
+![CMS Logos](https://www.buildhack.com/wp-content/uploads/2016/11/cms.png)
+
+A content management system (CMS) manages the creation and modification of digital content. It typically supports multiple users in a collaborative environment.\
+CMS features vary widely. Most CMSs include Web-based publishing, format management, history editing and version control, indexing, search, and retrieval. By their nature, content management systems support the separation of content and presentation.
+
+The most popular CMS systems are WordPress, Joomla! and Drupal. Each CMS is used by extremely popular websites such as Forbes, CNN, Sony, Harvard and even the White House. Here is a quick comparison between the three:
+
+| Creteria | WordPress | Joomla | Drupal |
+| -------- | --------- | ------ | ------ |
+| Released | 2003 | 2005 | 2001 |
+| Downloads | 140 Million | 63 Million | 15 Million |
+| Cost | Free | Free | Free |
+| Themes | 4,000+ | 1,000+ | 2,000+ |
+| Install Time | 5 Minutes | 10 Minutes | 10 Minutes |
+
+Although initially seem perfect for the job, further examination of those tool reveal the problem - they are too easy to work with. By itself, it is of course a good thing, but the consequences are bad. There is a lot of code that runs without our control. That makes it very hard for us to implement only the functionality we desire and makes us depend the cms itself. This is not the case with Angular, for example.\
+Also, there has been some serious security issues with all of those CMSs, which makes it less than ideal for us to use.
+
 ### Back-end
 #### 1. [Firebase](https://firebase.google.com/) - best option
 ![](https://firebase.google.com/images/brand-guidelines/logo-standard.png)
