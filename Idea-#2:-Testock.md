@@ -13,32 +13,66 @@ There are many disadvantages in the current state:
 Testock is a new platform for exams scans which tries to replace the other existing platforms.
 
 ## Features
-### Social Network
-Testock is more than just a smart drive, it is more like a social network. Each user can register to the website and create is own account. Then he can send messages to other users and more.
 
 ### Upload Scan
-The main feature of our project - each user can upload his scan for a specific exam. The user specifies important details about the scan: total grade points received for each question and more. A PDF editor will be provided to the user enabling him to omit non-relevant pages from him scan and to add a colorful and informative cover.
+The main feature of our project - each user can upload his scan for a specific exam. \
+The user specifies important details about the scan: 
+- The course of the exam
+- The semester
+- Whether it is Moed A, B or C
+- Exam grade - for each question separately
 
-### Rate Scan and Discussion
-Every user can rate other scans by their readability and other aspects. For each question, there will be a discussion on the scanned solution. 
-
-### Find Scans
-Filtering the scans by faculty, course, semester, lecturer name, readability, grade.
+### PDF Editing
+Upon uploading the scan, a PDF editor will be enable the student to edit his scan in a number of ways:
+- Omitting the first page (where his credentials appear)
+- Omitting blank pages
+- Omitting draft pages
+- Adding a colorful and informative cover (more about this later on)
 
 ### Additional Material
-Each exam will be supported with the official questions and solution if found. There will be an option to add relevant material such as lecturers and tutorials. 
+Each exam will be supported with the official exam form and official solution if found.\
+There will be an option to add relevant material such as lectures and tutorials. 
+
+### Front-page Indexing
+To allow students to easily identify the type of the document they're seeing, the front-page of every document will have different color, and will have descriptive text shown in big text. \
+Note: we are aware to the fact that many students prefer printing to viewing document online. When they print, the use gray-scale so save some money. So the color we choose will have unique grey-scale reference as well. 
+
+### Rating
+Every user can rate other scans by their readability, quality of solutions, level of details, etc.
+
+### Discussion
+Let's say there is a mistake in a question in some exam. Nowadays, every semester there is a discussion in the facebook group regarding that question, and every time the students agree it's a mistake, but it take a day or two and a lot of frustration. 
+
+The system will enable discussion regarding each and every question. The benefit is great. Now this discussion will happen just once, and will be saved on site for the next generations to come.
+
+### Find Scans
+The scans will be filtered by the following parameters:
+- Faculty and Course
+- Semester
+- Lecturer
+- Readability
+- might add more later
 
 ### Study Progress
-Checklist which exams I've already solved and what is my progress (how ready am I for the exam).
+The journey of a user inside the system (during the preparation for a single exam) consists of finding and correct course and then doing as many exams as possible. To do so, he needs to keep track of what exams did he solve by now, and what are his plans for the rest of the period.
 
-### Better for the environment
-Many exams have open material, therefore omitting redundant pages from the scans will reduce the number of printed papers.
+The systems will provide students with a checklist which will help them keep track of their work and progress and plan their entire exam preparation with ease.
 
-### Generic solution
-Testock will work not only for the computer faculty in the Technion. It will for each faculty, and even other universities!
-
-### Points
+### Rewards
 For each action in the website, the user will receive points. Like a small competition - "who uploads the best scans?". A collaboration with ASAT is possible, allowing users to convert points to books or meals in Beit HaStudent.
+
+## System's Adavantages
+
+### Social Network
+Testock is more than just a smart drive, it is more like a social network. Each user can register to the website, create his own account and start interactive with other users. We might even want to implement a chat or some kind of direct messaging (DM) system.
+
+### Generic Solution
+Developed once, Testock will work not only for the computer faculty in the Technion. It will work in every faculty, and even other universities! 
+
+### Save The Planet
+Omitting redundant pages from the scans will reduce the number of printed papers. This is relevant not only in exam preparation, but with exams with open materials too, where students print a bunch of previous exams and solutions in lots and lots of copies (at least one per student).
+
+Let's run a quick calculation: A single exam with, let's say 30 students, each printing _only_ 4 exams, and _only_ 1 solution per exam, each with _only_ 10 blank (redundant) pages - **That's 1,200 pages we didn't print at all!**
 
 ## Frameworks
 ### Client-side app
