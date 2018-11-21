@@ -35,7 +35,7 @@ There will be an option to add relevant material such as lectures and tutorials.
 
 ### Front-page Indexing
 To allow students to easily identify the type of the document they're seeing, the front-page of every document will have different color, and will have descriptive text shown in big text. \
-Note: we are aware to the fact that many students prefer printing to viewing document online. When they print, the use gray-scale so save some money. So the color we choose will have unique grey-scale reference as well. 
+Note: we are aware to the fact that many students prefer printing to viewing document online. When they print, the use gray-scale so save some money. So the color we choose will have unique grey-scale reference as well. Not only that, we will have a different background pattern on each type of document, so it will be crystal-clear which type is it.
 
 ### Rating
 Every user can rate other scans by their readability, quality of solutions, level of details, etc.
